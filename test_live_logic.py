@@ -43,7 +43,7 @@ connected = broker.connect()
 check("TWS connection", connected)
 if not connected:
     print("Cannot continue — not connected.")
-    sys.exit(1)
+    sys.sys.exit(1)
 
 om = OrderManager(config, broker, rm)
 
